@@ -1,0 +1,15 @@
+{
+  "name": "pi-fzf-at",
+  "version": "0.1.0",
+  "description": "Use fzf for @ file attachment search in pi",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "fzf", "extension"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexrp02/pi-fzf-at.git"
+  },
+  "pi": {
+    "extensions": ["./extensions/fzf-at.ts"]
+  }
+}
